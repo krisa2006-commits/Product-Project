@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Product.css">
+    <title>Product Management</title>
+</head>
+
+<body>
+    <section class="crud-section">
+
+        <div class="heading">
+            <h1>👜 Product Management</h1>
+            <p>Add, manage and organize your products easily</p>
+        </div>
+
+        <form id="productForm">
+
+            <input type="text" id="title" placeholder="📦 Product Title">
+
+            <input type="number" id="price" placeholder="₹ Price">
+
+            <input type="text" id="image" placeholder="🔗 Image URL">
+
+            <input type="text" id="category" placeholder="🏷️ Category">
+
+            <button type="submit">
+                + Add Product
+            </button>
+
+        </form>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3>Total Products</h3>
+                <span id="totalProducts">0</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>Categories</h3>
+                <span id="totalCategories">0</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>Total Value</h3>
+                <span id="totalValue">₹0</span>
+            </div>
+
+        </div>
+
+        <div class="controls">
+
+            <input type="text" id="searchInput" placeholder="🔍 Search Products">
+
+            <select id="sortPrice">
+                <option value="">Sort By Price</option>
+                <option value="low">Low To High</option>
+                <option value="high">High To Low</option>
+            </select>
+
+            <select id="filterCategory">
+                <option value="all">All Categories</option>
+            </select>
+
+        </div>
+
+        <div id="crudProducts"></div>
+
+    </section>
+
+    <script src="Product.js"></script>
+</body>
+
+</html>
